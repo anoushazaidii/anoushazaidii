@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Anousha 👋
 
-<!--
-**anoushazaidii/anoushazaidii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Software Engineer & AI Master's Student** at the **University of Bologna**. With a background in full-stack and mobile development, I am now specializing in **Artificial Intelligence and Machine Learning**, focusing on how to build and deploy intelligent, scalable systems.
 
-Here are some ideas to get you started:
+### 🧠 Evolution: Dev ➔ AI
+- **The Foundation:** 4 years of Software Engineering (Bachelors), building cross-platform apps with **Flutter** and robust backends with **Python & PHP**.
+- **The Focus:** Currently deep-diving into **Deep Learning, Statistics, and MLDM**. 
+- **The Goal:** Bridging the gap between software architecture and autonomous AI agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| **AI & Data Science** | Python, PyTorch, Scikit-Learn, Statistics, MLDM |
+| **Mobile Development** | Flutter, Dart, Firebase |
+| **Backend & APIs** | Python (FastAPI/Flask), PHP, RESTful APIs, SQL |
+| **Automation** | n8n, Make.com, AI Agents |
